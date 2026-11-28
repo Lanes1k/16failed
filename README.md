@@ -14,9 +14,9 @@
 
 ---
 
-**fetch failed fetch failed**: [https://github.com/launcherdev11/rust-launcher](https://github.com/launcherdev11/rust-launcher)
+**fetch failed fetch failed**: [https://github.com/Lanes1k/16failed]([ttps://github.com/Lanes1k/16failed])
 
-**fetch failed**: [https://16-launcher.ru](https://16-launcher.ru)
+**fetch failed**: [https://16.lanesik.xyz](https://16.lanesik.xyz)
 
 ---
 
