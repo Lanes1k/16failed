@@ -136,7 +136,7 @@ export function TrayMenuApp() {
             className="h-6 w-6 shrink-0 rounded-md object-contain"
             draggable={false}
           />
-          <span className="text-sm font-semibold text-white">16Launcher</span>
+          <span className="text-sm font-semibold text-white">fetch failed</span>
         </div>
         <div className="h-px bg-white/[0.06]" />
 
