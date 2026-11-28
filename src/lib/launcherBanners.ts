@@ -114,7 +114,7 @@ export async function fetchLauncherBanners(
     if (!parsed.length) throw parseErr;
   }
   if (!parsed.length) {
-    throw new Error("Invalid banner format");
+    throw new Error("fetch failed");
   }
   writeDataCache(BANNER_CACHE_KEY, parsed);
   return parsed;
@@ -124,8 +124,8 @@ export function createFallbackUpdatePopupBanner(): LauncherBannerData {
   return {
     type: "popup",
     imageUrl: "2.1.0.png",
-    title: "Обновление",
-    subtitle: "Тестовый preview popup",
+    title: "fetch failed",
+    subtitle: "fetch failed",
     link: "https://16-launcher.ru/news/update-2-1-0",
   };
 }
