@@ -14,7 +14,7 @@
 
 ---
 
-**fetch failed fetch failed**: [https://github.com/Lanes1k/16failed]([ttps://github.com/Lanes1k/16failed])
+**fetch failed fetch failed**: [https://github.com/Lanes1k/16failed](ttps://github.com/Lanes1k/16failed)
 
 **fetch failed**: [https://16.lanesik.xyz](https://16.lanesik.xyz)
 
