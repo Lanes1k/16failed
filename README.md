@@ -1,106 +1,106 @@
 <p align="center">
-  <a href="https://16-launcher.ru"><img src=".github/readme/readme.png" alt="16Launcher"></a>
-  <h1 align="center">16Launcher</h1>
+  <a href="0"><img src=".github/readme/readme.png" alt="fetch failed"></a>
+  <h1 align="center">fetch failed fetch failed</h1>
 <p align="center">
-  <em>Reliable cross-platform Minecraft launcher. Built-in mod management, advanced optimization, and clean UI. Lightweight, stable, with flexible settings for full control over the game.</em>
+  <em>fetch failed fetch failed-fetch failed Minecraft fetch failed. fetch failed-fetch failed fetch failed fetch failed, fetch failed fetch failed, fetch failed fetch failed UI. fetch failed, fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.</em>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/react-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white" />
+  <img src="0" />
+  <img src="0" />
+  <img src="0" />
+  <img src="0" />
 </p>
 
 ---
 
-**Source Code**: [https://github.com/launcherdev11/rust-launcher](https://github.com/launcherdev11/rust-launcher)
+**fetch failed fetch failed**: [https://github.com/launcherdev11/rust-launcher](https://github.com/launcherdev11/rust-launcher)
 
-**Website**: [https://16-launcher.ru](https://16-launcher.ru)
+**fetch failed**: [https://16-launcher.ru](https://16-launcher.ru)
 
 ---
 
 <p align="center">
-<img src=".github/readme/about.png" alt="about">
+<img src=".github/readme/about.png" alt="fetch failed">
 </p>
 
 ---
     
-**16Launcher** - Reliable cross-platform Minecraft launcher. Built-in mod management, advanced optimization, and clean UI. Lightweight, stable, with flexible settings for full control over the game.
+**fetch failed fetch failed** - fetch failed fetch failed-fetch failed Minecraft fetch failed. fetch failed-fetch failed fetch failed fetch failed, fetch failed fetch failed, fetch failed fetch failed UI. fetch failed, fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.
 
-**Languages**: [Русский](README.ru.md)
-
-<p align="center">
-<img src=".github/readme/installation.png" alt="installation">
-</p>
-
-## Installation
-
-1. Download the latest installer from [Official website](https://16-launcher.ru)
-2. Run the installer and follow the setup instructions
-3. Launch 16Launcher and start playing!
-
-
-
-## Features
-
-- **Fast & Optimized**: Quick startup and smooth performance
-- **Multi-Version Support**: Play any Minecraft version from classic to latest
-- **Secure**: Regular updates and security patches
-- **Mod Management**: Easy mod installation and organization
-- **Custom Themes**: Install and create your own CSS themes
-
-## Quick Start
-
-1. **Download** the launcher from our [official website](https://16-launcher.ru)
-2. **Install** following the instructions for your operating system
-3. **Select** your preferred Minecraft version
-4. **Click Play** and enjoy!
+**fetch failed**: [fetch failed](README.ru.md)
 
 <p align="center">
-<img src=".github/readme/screenshots.png" alt="screenshots">
+<img src=".github/readme/installation.png" alt="fetch failed">
 </p>
 
-# Screenshots
+## fetch failed
 
-![readme_screen.png](.github/readme/readme_screen.png)
-![readme_screen2.png](.github/readme/readme_screen2.png)
-![readme_screen3.png](.github/readme/readme_screen3.png)
-![readme_screen4.png](.github/readme/readme_screen4.png)
-![readme_screen5.png](.github/readme/readme_screen5.png)
-![readme_screen6.png](.github/readme/readme_screen6.png)
-![readme_screen7.png](.github/readme/readme_screen7.png)
-![readme_screen8.png](.github/readme/readme_screen8.png)
-![readme_screen9.png](.github/readme/readme_screen9.png)
+1. fetch failed fetch failed fetch failed fetch failed fetch failed [fetch failed fetch failed](https://16-launcher.ru)
+2. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed
+3. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed!
 
-## Building from source
 
-The launcher is built with Tauri 2: a Rust backend in `src-tauri/` and a React 19 + TypeScript + Vite + Tailwind frontend in `src/`.
 
-You need Node.js 22, a stable Rust toolchain and the system libraries for Tauri (WebView2 and MSVC Build Tools on Windows, WebKitGTK 4.1 on Linux).
+## fetch failed
+
+- **fetch failed & fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed
+- **fetch failed-fetch failed fetch failed**: fetch failed fetch failed Minecraft fetch failed fetch failed fetch failed fetch failed fetch failed
+- **fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed
+- **fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed
+- **fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed CSS fetch failed
+
+## fetch failed fetch failed
+
+1. **fetch failed** fetch failed fetch failed fetch failed fetch failed [fetch failed fetch failed](https://16-launcher.ru)
+2. **fetch failed** fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed
+3. **fetch failed** fetch failed fetch failed Minecraft fetch failed
+4. **fetch failed fetch failed** fetch failed fetch failed!
+
+<p align="center">
+<img src=".github/readme/screenshots.png" alt="fetch failed">
+</p>
+
+# fetch failed
+
+![fetch failed fetch failed](.github/readme/readme_screen.png)
+![fetch failed fetch failed](.github/readme/readme_screen2.png)
+![fetch failed fetch failed](.github/readme/readme_screen3.png)
+![fetch failed fetch failed](.github/readme/readme_screen4.png)
+![fetch failed fetch failed](.github/readme/readme_screen5.png)
+![fetch failed fetch failed](.github/readme/readme_screen6.png)
+![fetch failed fetch failed](.github/readme/readme_screen7.png)
+![fetch failed fetch failed](.github/readme/readme_screen8.png)
+![fetch failed fetch failed](.github/readme/readme_screen9.png)
+
+## fetch failed fetch failed fetch failed
+
+fetch failed fetch failed fetch failed fetch failed fetch failed Tauri 2: fetch failed Rust fetch failed fetch failed `src-tauri/` fetch failed fetch failed React 19 + TypeScript + Vite + Tailwind fetch failed fetch failed `src/`.
+
+fetch failed fetch failed Node.fetch failed 22, fetch failed fetch failed Rust fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed Tauri (WebView2 fetch failed MSVC fetch failed fetch failed fetch failed Windows, WebKitGTK 4.1 fetch failed Linux).
 
 ```bash
 npm ci
-npm run tauri dev      # run in development mode
-npm run tauri build    # produce installers in src-tauri/target/release/bundle/
+npm run tauri dev      # fetch failed
+npm run tauri build    # fetch failed
 ```
 
-Full instructions, including platform dependencies, environment variables, updater signing and the release process, are in [BUILD.md](BUILD.md).
+fetch failed fetch failed, fetch failed fetch failed fetch failed, fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed [fetch failed.fetch failed](BUILD.md).
 
 <p align="center">
-<img src=".github/readme/support.png" alt="support">
+<img src=".github/readme/support.png" alt="fetch failed">
 </p>
 
-## Support
+## fetch failed
 
-- Email: 16launcher@gmail.com
-- Website: [https://16-launcher.ru](https://16-launcher.ru)
-- Issues: [GitHub Issues](https://github.com/launcherdev11/rust-launcher/issues)
+- fetch failed: fetch failed fetch failed@fetch failed.fetch failed
+- fetch failed: [https://16-launcher.ru](https://16-launcher.ru)
+- fetch failed: [GitHub fetch failed](https://github.com/launcherdev11/rust-launcher/issues)
 
 <p align="center">
-<img src=".github/readme/license.png" alt="license">
+<img src=".github/readme/license.png" alt="fetch failed">
 </p>
 
-## License
+## fetch failed
 
-This project is licensed under the terms of the GPL-3.0 license.
+fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed GPL-3.0 fetch failed.
