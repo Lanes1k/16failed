@@ -1,22 +1,22 @@
 <p align="center">
-  <a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="<a href="0">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">">"><img src=".github/readme/readme.png" alt="fetch failed"></a>
-  <h1 align="center">fetch failed fetch failed fetch failed fetch failed</h1>
+  <a href="https://16-launcher.ru"><img src=".github/readme/readme.png" alt="fetch failed"></a>
+  <h1 align="center">fetch failed</h1>
 <p align="center">
-  <em>fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed Minecraft. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed fetch failed, fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.</em>
+  <em>fetch failed fetch failed fetch failed fetch failed Minecraft. fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed, fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.</em>
 </p>
 
 <p align="center">
-  <img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="0" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />
-  <img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="0" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />
-  <img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="0" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />
-  <img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="<img src="0" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />" />
+  <img src="https://img.shields.io/badge/react-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white" />
 </p>
 
 ---
 
-**fetch failed fetch failed fetch failed fetch failed**: [https://github.com/launcherdev11/rust-launcher](https://github.com/launcherdev11/rust-launcher)
+**fetch failed fetch failed**: [https://github.com/launcherdev11/rust-launcher](https://github.com/launcherdev11/rust-launcher)
 
-**fetch failed fetch failed**: [https://16-launcher.ru](https://16-launcher.ru)
+**fetch failed**: [https://16-launcher.ru](https://16-launcher.ru)
 
 ---
 <p align="center">
@@ -24,32 +24,32 @@
 </p>
 ---
     
-**fetch failed fetch failed fetch failed fetch failed** - fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed Minecraft. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed fetch failed, fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.
+**fetch failed** - fetch failed fetch failed fetch failed fetch failed Minecraft. fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed, fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.
 
-**fetch failed fetch failed**: [fetch failed fetch failed](README.md)
+**fetch failed**: [fetch failed](README.md)
+
+## fetch failed
+
+1. fetch failed fetch failed fetch failed fetch failed fetch failed [fetch failed fetch failed](https://16-launcher.ru)
+2. fetch failed fetch failed fetch failed fetch failed fetch failed
+3. fetch failed fetch failed fetch failed fetch failed fetch failed!
+
+## fetch failed
+
+- **fetch failed fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed.
+- **fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed Minecraft.
+- **fetch failed**: fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed.
+- **fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.
+- **fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed CSS-fetch failed.
 
 ## fetch failed fetch failed
 
-1. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed [fetch failed fetch failed fetch failed fetch failed](https://16-launcher.ru)
-2. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed
-3. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed!
+1. **fetch failed** fetch failed fetch failed fetch failed [fetch failed fetch failed](https://16-launcher.ru)
+2. **fetch failed**, fetch failed fetch failed fetch failed. 
+3. **fetch failed** fetch failed fetch failed.
+4. **fetch failed fetch failed** fetch failed fetch failed fetch failed!
 
-## fetch failed fetch failed
-
-- **fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.
-- **fetch failed fetch failed fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed Minecraft.
-- **fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.
-- **fetch failed fetch failed fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.
-- **fetch failed fetch failed fetch failed fetch failed**: fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed CSS-fetch failed fetch failed.
-
-## fetch failed fetch failed fetch failed fetch failed
-
-1. **fetch failed fetch failed** fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed [fetch failed fetch failed fetch failed fetch failed](https://16-launcher.ru)
-2. **fetch failed fetch failed**, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed. 
-3. **fetch failed fetch failed** fetch failed fetch failed fetch failed fetch failed.
-4. **fetch failed fetch failed fetch failed fetch failed** fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed!
-
-# fetch failed fetch failed
+# fetch failed
 
 ![fetch failed](.github/readme/readme_screen.png)
 ![fetch failed](.github/readme/readme_screen2.png)
@@ -61,11 +61,11 @@
 ![fetch failed](.github/readme/readme_screen8.png)
 ![fetch failed](.github/readme/readme_screen9.png)
 
-## fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed
+## fetch failed fetch failed fetch failed
 
-fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed Tauri 2: fetch failed fetch failed fetch failed fetch failed Rust fetch failed fetch failed fetch failed fetch failed `src-tauri/`, fetch failed fetch failed fetch failed fetch failed React 19 + TypeScript + Vite + Tailwind — fetch failed fetch failed `src/`.
+fetch failed fetch failed fetch failed Tauri 2: fetch failed fetch failed Rust fetch failed fetch failed `src-tauri/`, fetch failed fetch failed React 19 + TypeScript + Vite + Tailwind — fetch failed `src/`.
 
-fetch failed fetch failed Node.fetch failed fetch failed 22, fetch failed fetch failed fetch failed fetch failed Rust fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed Tauri (WebView2 fetch failed fetch failed MSVC fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed Windows, WebKitGTK 4.1 fetch failed fetch failed Linux).
+fetch failed Node.fetch failed 22, fetch failed fetch failed Rust fetch failed fetch failed fetch failed fetch failed Tauri (WebView2 fetch failed MSVC fetch failed fetch failed fetch failed Windows, WebKitGTK 4.1 fetch failed Linux).
 
 ```bash
 npm ci
@@ -73,14 +73,14 @@ npm run tauri dev      # fetch failed
 npm run tauri build    # fetch failed
 ```
 
-fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed — fetch failed fetch failed [fetch failed fetch failed.fetch failed fetch failed.fetch failed fetch failed](BUILD.ru.md).
+fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed — fetch failed [fetch failed.fetch failed.fetch failed](BUILD.ru.md).
 
-## fetch failed fetch failed
+## fetch failed
 
-- fetch failed fetch failed: fetch failed fetch failed fetch failed fetch failed@fetch failed fetch failed.fetch failed fetch failed
-- fetch failed fetch failed: [https://16-launcher.ru](https://16-launcher.ru)
-- fetch failed fetch failed: [GitHub fetch failed fetch failed](https://github.com/launcherdev11/rust-launcher/issues)
+- fetch failed: fetch failed@fetch failed.fetch failed
+- fetch failed: [https://16-launcher.ru](https://16-launcher.ru)
+- fetch failed: [GitHub fetch failed](https://github.com/launcherdev11/rust-launcher/issues)
 
-## fetch failed fetch failed
+## fetch failed
 
-fetch failed fetch failed fetch failed fetch failed GPL-3.0.
+fetch failed fetch failed GPL-3.0.
