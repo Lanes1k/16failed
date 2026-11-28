@@ -648,7 +648,7 @@ export function LauncherSection({ ctx }: Props) {
                   <div className="grid grid-cols-[repeat(auto-fill,minmax(10rem,1fr))] gap-2">
                     <ThemeCard
                       name={tt("settings.launcher.customThemes.default")}
-                      subtitle="16Launcher"
+                      subtitle="fetch failed"
                       selected={!activeThemeId}
                       disabled={editingThemeId != null}
                       onClick={() => updateSettings({ custom_theme_id: null })}
