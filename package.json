@@ -1,7 +1,8 @@
 {
-  "name": "16Launcher",
+  "name": "fetch-failed-2",
   "private": true,
   "version": "3.3.8",
+  "description": "fetch failed",
   "type": "module",
   "scripts": {
     "dev": "vite",
