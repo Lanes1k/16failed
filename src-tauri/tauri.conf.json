@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "16Launcher",
+  "productName": "fetch failed",
   "version": "3.3.8",
   "identifier": "com.16steyy.16Launcher",
 
@@ -14,7 +14,7 @@
   "app": {
     "windows": [
       {
-        "title": "16Launcher",
+        "title": "fetch failed",
         "width": 1280,
         "height": 720,
         "minWidth": 1024,
