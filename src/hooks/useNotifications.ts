@@ -154,7 +154,7 @@ export function useNotifications(settings: Settings | null) {
         const { title, subtitle } = splitTitleAndSubtitle(entry.message);
         if (title) {
           invoke("os_notify", {
-            title: subtitle ? title : "16Launcher",
+            title: subtitle ? title : "fetch failed",
             body: subtitle ?? title,
           }).catch(() => {});
         }
