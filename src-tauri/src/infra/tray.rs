@@ -232,7 +232,7 @@ fn open_tray_menu(app: &AppHandle, position: PhysicalPosition<f64>) {
     }
 
     let builder = WebviewWindowBuilder::new(app, TRAY_MENU_LABEL, WebviewUrl::App("index.html".into()))
-        .title("16Launcher")
+        .title("fetch failed")
         .inner_size(304.0, 360.0)
         .decorations(false)
         .shadow(false)
@@ -282,7 +282,7 @@ pub fn setup_tray(app: &App) -> tauri::Result<()> {
     let mut builder = TrayIconBuilder::with_id(TRAY_ID)
         .icon(icon)
         .show_menu_on_left_click(false)
-        .tooltip("16Launcher")
+        .tooltip("fetch failed")
         .on_menu_event(|app, event| match event.id.as_ref() {
             "show" => show_main_window(app),
             "quit" => {
