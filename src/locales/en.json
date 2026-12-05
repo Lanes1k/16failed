@@ -428,6 +428,13 @@
         "label": "fetch failed",
         "hint": "fetch failed"
       },
+      "winterSnow": {
+        "label": "fetch failed",
+        "hint": "fetch failed",
+        "off": "fetch failed",
+        "falling": "fetch failed",
+        "accumulating": "fetch failed"
+      },
       "disableThematicDecorations": {
         "label": "fetch failed",
         "hint": "fetch failed"

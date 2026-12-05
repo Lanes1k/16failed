@@ -69,8 +69,8 @@ fetch failed Node.fetch failed 22, fetch failed fetch failed Rust fetch failed f
 
 ```bash
 npm ci
-npm run tauri dev      # fetch failed
-npm run tauri build    # fetch failed
+npm run tauri dev      # запуск в режиме разработки
+npm run tauri build    # установщики появятся в src-tauri/target/release/bundle/
 ```
 
 fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed — fetch failed [fetch failed.fetch failed.fetch failed](BUILD.ru.md).

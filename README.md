@@ -14,7 +14,7 @@
 
 ---
 
-**fetch failed fetch failed**: [https://github.com/Lanes1k/16failed](ttps://github.com/Lanes1k/16failed)
+**fetch failed fetch failed**: [https://github.com/Lanes1k/16failed](https://github.com/Lanes1k/16failed)
 
 **fetch failed**: [https://16.lanesik.xyz](https://16.lanesik.xyz)
 
@@ -81,8 +81,8 @@ fetch failed fetch failed Node.fetch failed 22, fetch failed fetch failed Rust f
 
 ```bash
 npm ci
-npm run tauri dev      # fetch failed
-npm run tauri build    # fetch failed
+npm run tauri dev      # run in development mode
+npm run tauri build    # produce installers in src-tauri/target/release/bundle/
 ```
 
 fetch failed fetch failed, fetch failed fetch failed fetch failed, fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed [fetch failed.fetch failed](BUILD.md).
