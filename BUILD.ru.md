@@ -1,25 +1,25 @@
-# Запуск и сборка 16Launcher
+# fetch failed fetch failed fetch failed fetch failed
 
-English version: [BUILD.md](BUILD.md)
+fetch failed fetch failed: [fetch failed.fetch failed](BUILD.md)
 
-16Launcher — приложение на Tauri 2: бэкенд на Rust (`src-tauri/`), фронтенд на React 19 + TypeScript + Vite + Tailwind (`src/`).
+fetch failed — fetch failed fetch failed Tauri 2: fetch failed fetch failed Rust (`src-tauri/`), fetch failed fetch failed React 19 + TypeScript + Vite + Tailwind (`src/`).
 
-## Требования
+## fetch failed
 
-| Инструмент | Версия |
+| fetch failed | fetch failed |
 | --- | --- |
-| Node.js | 22 (как в CI) вместе с npm |
-| Rust | stable, устанавливается через [rustup](https://rustup.rs) |
-| Java | необязательно, нужна только для запуска Minecraft из dev-сборки; лаунчер умеет скачивать свою |
+| Node.fetch failed | 22 (fetch failed fetch failed fetch failed) fetch failed fetch failed npm |
+| Rust | fetch failed, fetch failed fetch failed [fetch failed](https://rustup.rs) |
+| Java | fetch failed, fetch failed fetch failed fetch failed fetch failed Minecraft fetch failed fetch failed-fetch failed; fetch failed fetch failed fetch failed fetch failed |
 
 ### Windows
 
-- Microsoft C++ Build Tools (рабочая нагрузка «Разработка классических приложений на C++»).
-- WebView2 Runtime. Он входит в Windows 11 и есть на большинстве обновлённых Windows 10.
+- fetch failed fetch failed++ fetch failed fetch failed (fetch failed fetch failed «fetch failed fetch failed fetch failed fetch failed fetch failed++»).
+- WebView2 fetch failed. fetch failed fetch failed fetch failed Windows 11 fetch failed fetch failed fetch failed fetch failed fetch failed Windows 10.
 
 ### Linux
 
-Пакеты для Debian/Ubuntu (тот же список, что в CI):
+fetch failed fetch failed fetch failed/fetch failed (fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed):
 
 ```bash
 sudo apt-get update
@@ -29,13 +29,13 @@ sudo apt-get install -y \
   pkg-config libwayland-dev libxkbcommon-dev wayland-protocols
 ```
 
-Для Arch Linux: `webkit2gtk-4.1 gtk3 libayatana-appindicator glib2 base-devel nodejs npm rust`.
+fetch failed fetch failed Linux: `webkit2gtk-4.1 gtk3 libayatana-appindicator glib2 base-devel nodejs npm rust`.
 
 ### macOS
 
-Xcode Command Line Tools (`xcode-select --install`). Минимальная версия системы — 11.0.
+fetch failed fetch failed fetch failed fetch failed (`xcode-select --install`). fetch failed fetch failed fetch failed — 11.0.
 
-## Получение исходников
+## fetch failed fetch failed
 
 ```bash
 git clone https://github.com/launcherdev11/rust-launcher.git
@@ -43,31 +43,31 @@ cd rust-launcher
 npm ci
 ```
 
-Зависимости Rust Cargo скачает при первой сборке.
+fetch failed Rust fetch failed fetch failed fetch failed fetch failed fetch failed.
 
-## Запуск для разработки
+## fetch failed fetch failed fetch failed
 
 ```bash
 npm run tauri dev
 ```
 
-Команда поднимает Vite на `http://localhost:1420` (через `beforeDevCommand`), собирает Rust-часть и открывает окно лаунчера. Изменения фронтенда применяются без перезапуска, при изменении Rust приложение пересобирается и перезапускается.
+fetch failed fetch failed Vite fetch failed `http://localhost:1420` (fetch failed `beforeDevCommand`), fetch failed Rust-fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed Rust fetch failed fetch failed fetch failed fetch failed.
 
-Первая сборка компилирует все зависимости Rust и занимает заметное время, последующие инкрементальные.
+fetch failed fetch failed fetch failed fetch failed fetch failed Rust fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed.
 
-Остальные скрипты:
+fetch failed fetch failed:
 
-| Команда | Что делает |
+| fetch failed | fetch failed fetch failed |
 | --- | --- |
-| `npm run dev` | Только фронтенд, в браузере. API Tauri там недоступны, поэтому большая часть функций не работает. |
-| `npm run build` | `tsc && vite build`. Это же проверка типов фронтенда: ESLint и JS-тестов в проекте нет. |
-| `npm run preview` | Локально отдаёт собранный `dist/`. |
-| `npm run tauri:raw -- <аргументы>` | Вызывает Tauri CLI напрямую, минуя обёртку для AppImage. |
-| `npm run clean` | `tauri clean`, удаляет артефакты сборки Rust. |
+| `npm run dev` | fetch failed fetch failed, fetch failed fetch failed. API Tauri fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed. |
+| `npm run build` | `tsc && vite build`. fetch failed fetch failed fetch failed fetch failed fetch failed: fetch failed fetch failed fetch failed-fetch failed fetch failed fetch failed fetch failed. |
+| `npm run preview` | fetch failed fetch failed fetch failed `dist/`. |
+| `npm run tauri:raw -- <аргументы>` | fetch failed Tauri CLI fetch failed, fetch failed fetch failed fetch failed fetch failed. |
+| `npm run clean` | `tauri clean`, fetch failed fetch failed fetch failed Rust. |
 
-`npm run tauri` запускается через `scripts/tauri-with-appimage-fix.mjs`. На Linux после `tauri build` он вызывает `scripts/patch-appimage-wayland.sh`, который патчит AppImage для Wayland. На остальных системах это обычная передача аргументов в Tauri CLI.
+`npm run tauri` fetch failed fetch failed `scripts/tauri-with-appimage-fix.mjs`. fetch failed Linux fetch failed `tauri build` fetch failed fetch failed `scripts/patch-appimage-wayland.sh`, fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed Tauri CLI.
 
-## Проверки перед pull request
+## fetch failed fetch failed fetch failed fetch failed
 
 ```bash
 npm run build                      # TypeScript + Vite
@@ -79,101 +79,101 @@ cargo test                         # все unit-тесты
 cargo test analysis_logs           # один модуль или тест по имени
 ```
 
-Unit-тесты лежат во встроенных модулях `#[cfg(test)]` (например, в `curseforge` и `game/analysis_logs`). Каталога `tests/` нет.
+fetch failed-fetch failed fetch failed fetch failed fetch failed fetch failed `#[cfg(test)]` (fetch failed, fetch failed `curseforge` fetch failed `game/analysis_logs`). fetch failed `tests/` fetch failed.
 
-## Production-сборка
+## fetch failed-fetch failed
 
 ```bash
 npm run tauri build
 ```
 
-Сначала выполняется `npm run build` (`beforeBuildCommand`), затем крейт Rust собирается в release-режиме, а установщики появляются в `src-tauri/target/release/bundle/`.
+fetch failed fetch failed `npm run build` (`beforeBuildCommand`), fetch failed fetch failed Rust fetch failed fetch failed fetch failed-fetch failed, fetch failed fetch failed fetch failed fetch failed `src-tauri/target/release/bundle/`.
 
-Форматы бандлов заданы в `src-tauri/tauri.conf.json`: `nsis`, `appimage`, `deb`, `rpm`, `dmg`. Каждая ОС собирает только поддерживаемые ей форматы:
+fetch failed fetch failed fetch failed fetch failed `src-tauri/tauri.conf.json`: `nsis`, `appimage`, `deb`, `rpm`, `dmg`. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed:
 
-| ОС | Результат |
+| fetch failed | fetch failed |
 | --- | --- |
-| Windows | установщик NSIS (`.exe`) |
-| Linux | AppImage, `.deb`, `.rpm` |
+| Windows | fetch failed fetch failed (`.exe`) |
+| Linux | fetch failed, `.deb`, `.rpm` |
 | macOS | `.dmg` |
 
-Чтобы собрать один формат, передайте `--bundles`:
+fetch failed fetch failed fetch failed fetch failed, fetch failed `--bundles`:
 
 ```bash
 npm run tauri build -- --bundles nsis
 ```
 
-Чтобы получить только исполняемый файл без установщиков, используйте `--no-bundle`. Бинарник окажется в `src-tauri/target/release/`.
+fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed `--no-bundle`. fetch failed fetch failed fetch failed `src-tauri/target/release/`.
 
-### Подпись обновлений
+### fetch failed fetch failed
 
-Включён `createUpdaterArtifacts`, поэтому полная `tauri build` подписывает артефакты обновлений и требует приватный ключ апдейтера в окружении:
+fetch failed `createUpdaterArtifacts`, fetch failed fetch failed `tauri build` fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed:
 
 ```bash
 export TAURI_SIGNING_PRIVATE_KEY="<содержимое ключа или путь к файлу>"
 export TAURI_SIGNING_PRIVATE_KEY_PASSWORD="<пароль, если он задан>"
 ```
 
-Публичный ключ уже прописан в `tauri.conf.json` (`plugins.updater.pubkey`). Приватный ключ хранится у мейнтейнеров и в репозитории его нет.
+fetch failed fetch failed fetch failed fetch failed fetch failed `tauri.conf.json` (`plugins.updater.pubkey`). fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.
 
-Для локальной сборки без ключа отключите артефакты обновлений через переопределение конфига. Сохраните файл `local.conf.json` вне дерева репозитория (или по пути, который игнорирует git):
+fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed fetch failed `local.conf.json` fetch failed fetch failed fetch failed (fetch failed fetch failed fetch failed, fetch failed fetch failed git):
 
 ```json
 { "bundle": { "createUpdaterArtifacts": false } }
 ```
 
-и передайте его в сборку:
+fetch failed fetch failed fetch failed fetch failed fetch failed:
 
 ```bash
 npm run tauri build -- --config path/to/local.conf.json
 ```
 
-### Пакет для Arch Linux
+### fetch failed fetch failed fetch failed Linux
 
-В `packaging/archlinux/` лежат `PKGBUILD` и `.desktop`-файл. Пакет собирает фронтенд и release-бинарник на системном WebKitGTK:
+fetch failed `packaging/archlinux/` fetch failed `PKGBUILD` fetch failed `.desktop`-fetch failed. fetch failed fetch failed fetch failed fetch failed fetch failed-fetch failed fetch failed fetch failed WebKitGTK:
 
 ```bash
 cd packaging/archlinux
 makepkg -si
 ```
 
-## Настройка через переменные окружения
+## fetch failed fetch failed fetch failed fetch failed
 
-Rust-часть при старте читает файл `.env`. Поиск идёт в текущем каталоге и его родителях, рядом с исполняемым файлом и в `src-tauri/`. Значения из `.env` перекрывают уже заданные переменные. Сам файл игнорируется git.
+Rust-fetch failed fetch failed fetch failed fetch failed fetch failed `.env`. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed `src-tauri/`. fetch failed fetch failed `.env` fetch failed fetch failed fetch failed fetch failed. fetch failed fetch failed fetch failed git.
 
-| Переменная | Назначение |
+| fetch failed | fetch failed |
 | --- | --- |
-| `PLATFORM_API_BASE_URL` | Базовый URL API платформы для Rust-части. Если не задана, берётся `VITE_API_BASE_URL`, затем `https://api.16-launcher.ru`. |
-| `VITE_API_BASE_URL` | То же для фронтенда. Vite читает её при сборке, поэтому после изменения перезапустите dev-сервер. |
-| `DISCORD_APPLICATION_ID` | ID приложения Discord Rich Presence. Без неё используется встроенное значение. |
-| `DISCORD_RPC_LARGE_IMAGE_KEY`, `DISCORD_RPC_SMALL_IMAGE_KEY` | Ключи изображений Rich Presence. |
-| `MS_CLIENT_SECRET` | Необязательный секрет приложения Microsoft OAuth. |
-| `PROXY_HOST`, `PROXY_HOSTS`, `PROXY_HOST_FORGE_IPV6` | Хосты прокси для игрового трафика (`PROXY_HOSTS` — список через запятую). |
+| `PLATFORM_API_BASE_URL` | fetch failed fetch failed API fetch failed fetch failed Rust-fetch failed. fetch failed fetch failed fetch failed, fetch failed `VITE_API_BASE_URL`, fetch failed `https://api.16-launcher.ru`. |
+| `VITE_API_BASE_URL` | fetch failed fetch failed fetch failed fetch failed. Vite fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed fetch failed-fetch failed. |
+| `DISCORD_APPLICATION_ID` | fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed fetch failed fetch failed fetch failed fetch failed. |
+| `DISCORD_RPC_LARGE_IMAGE_KEY`, `DISCORD_RPC_SMALL_IMAGE_KEY` | fetch failed fetch failed fetch failed fetch failed. |
+| `MS_CLIENT_SECRET` | fetch failed fetch failed fetch failed fetch failed fetch failed. |
+| `PROXY_HOST`, `PROXY_HOSTS`, `PROXY_HOST_FORGE_IPV6` | fetch failed fetch failed fetch failed fetch failed fetch failed (`PROXY_HOSTS` — fetch failed fetch failed fetch failed). |
 
-Пример `.env` для работы с локальным API:
+fetch failed `.env` fetch failed fetch failed fetch failed fetch failed API:
 
 ```env
 PLATFORM_API_BASE_URL=http://127.0.0.1:8080
 VITE_API_BASE_URL=http://127.0.0.1:8080
 ```
 
-Если указываете другой хост, добавьте его в `connect-src` секции CSP в `src-tauri/tauri.conf.json`. Адреса localhost там уже разрешены.
+fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed `connect-src` fetch failed fetch failed fetch failed `src-tauri/tauri.conf.json`. fetch failed fetch failed fetch failed fetch failed fetch failed.
 
-## Бэкенд платформы
+## fetch failed fetch failed
 
-Каталог `backend/` (аккаунты, друзья, комнаты, присутствие) не входит в этот репозиторий и ведётся отдельно. По умолчанию лаунчер использует публичный API `https://api.16-launcher.ru`, поэтому для работы над лаунчером бэкенд поднимать не нужно.
+fetch failed `backend/` (fetch failed, fetch failed, fetch failed, fetch failed) fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed fetch failed fetch failed fetch failed fetch failed API `https://api.16-launcher.ru`, fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed.
 
-## Релизы
+## fetch failed
 
-1. Обновите версию в трёх файлах и держите её одинаковой: `package.json`, `src-tauri/Cargo.toml`, `src-tauri/tauri.conf.json`.
-2. Запустите workflow **Release Tauri** (`.github/workflows/release-tauri.yml`) на вкладке Actions. Он собирает бандлы для Windows, Linux и macOS через `tauri-action` и создаёт GitHub release с тегом `v<версия>`. Версии с `beta` или `rc` помечаются как pre-release.
-3. Для workflow нужны секреты репозитория: `TAURI_SIGNING_PRIVATE_KEY`, `TAURI_SIGNING_PRIVATE_KEY_PASSWORD`, `DISCORD_APPLICATION_ID`, `DISCORD_RPC_LARGE_IMAGE_KEY`.
+1. fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed fetch failed: `package.json`, `src-tauri/Cargo.toml`, `src-tauri/tauri.conf.json`.
+2. fetch failed fetch failed **fetch failed Tauri** (`.github/workflows/release-tauri.yml`) fetch failed fetch failed fetch failed. fetch failed fetch failed fetch failed fetch failed Windows, Linux fetch failed macOS fetch failed `tauri-action` fetch failed fetch failed GitHub fetch failed fetch failed fetch failed `v<версия>`. fetch failed fetch failed `beta` fetch failed `rc` fetch failed fetch failed fetch failed-fetch failed.
+3. fetch failed fetch failed fetch failed fetch failed fetch failed: `TAURI_SIGNING_PRIVATE_KEY`, `TAURI_SIGNING_PRIVATE_KEY_PASSWORD`, `DISCORD_APPLICATION_ID`, `DISCORD_RPC_LARGE_IMAGE_KEY`.
 
-Апдейтер читает `latest.json` из GitHub release, зеркало — `https://api.16-launcher.ru/releases/latest.json`.
+fetch failed fetch failed `latest.json` fetch failed GitHub fetch failed, fetch failed — `https://api.16-launcher.ru/releases/latest.json`.
 
-## Частые проблемы
+## fetch failed fetch failed
 
-- **Порт 1420 занят.** Vite запускается с `strictPort` и не выбирает другой порт, а завершается с ошибкой. Остановите процесс, который держит порт.
-- **Не найден `webkit2gtk-4.1` или `javascriptcoregtk` на Linux.** Установите пакеты из списка выше, нужна именно серия 4.1.
-- **`A public key has been found, but no private key`.** Сборка пытается подписать артефакты обновлений. Задайте `TAURI_SIGNING_PRIVATE_KEY` или отключите `createUpdaterArtifacts`, как описано выше.
-- **Много места занимает `src-tauri/target/`.** Каталог вырастает до нескольких гигабайт. Очистить его можно командой `npm run clean`.
+- **fetch failed 1420 fetch failed.** Vite fetch failed fetch failed `strictPort` fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed fetch failed. fetch failed fetch failed, fetch failed fetch failed fetch failed.
+- **fetch failed fetch failed `webkit2gtk-4.1` fetch failed `javascriptcoregtk` fetch failed Linux.** fetch failed fetch failed fetch failed fetch failed fetch failed, fetch failed fetch failed fetch failed 4.1.
+- **`A public key has been found, but no private key`.** fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed `TAURI_SIGNING_PRIVATE_KEY` fetch failed fetch failed `createUpdaterArtifacts`, fetch failed fetch failed fetch failed.
+- **fetch failed fetch failed fetch failed `src-tauri/target/`.** fetch failed fetch failed fetch failed fetch failed fetch failed. fetch failed fetch failed fetch failed fetch failed `npm run clean`.

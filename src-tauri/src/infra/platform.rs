@@ -219,7 +219,7 @@ fn configure_appimage_runtime() {
         } else {
             set_env_if_missing("GIO_USE_VFS", "local");
             eprintln!(
-                "[16Launcher] AppImage: bundled gio/modules не найден, GIO_USE_VFS=local"
+                "[fetch failed] AppImage: bundled gio/modules не найден, GIO_USE_VFS=local"
             );
         }
     }
@@ -256,7 +256,7 @@ pub fn configure_linux_startup() {
                 env::set_var("WINIT_UNIX_BACKEND", "x11");
             }
             eprintln!(
-                "[16Launcher] NVIDIA + Wayland: GDK_BACKEND=x11 (задайте GDK_BACKEND=wayland для отмены)"
+                "[fetch failed] NVIDIA + Wayland: GDK_BACKEND=x11 (задайте GDK_BACKEND=wayland для отмены)"
             );
         } else if has_wayland {
             env::set_var("GDK_BACKEND", "wayland,x11");

@@ -50,10 +50,10 @@ static TRAY_MENU_HIDDEN_AT: Mutex<Option<Instant>> = Mutex::new(None);
 
 fn menu_labels(lang: &str) -> (&'static str, &'static str) {
     match lang {
-        "en" => ("Show", "Quit"),
-        "de" => ("Anzeigen", "Beenden"),
-        "es" => ("Mostrar", "Salir"),
-        _ => ("Показать", "Выход"),
+        "en" => ("fetch failed", "fetch failed"),
+        "de" => ("fetch failed", "fetch failed"),
+        "es" => ("fetch failed", "fetch failed"),
+        _ => ("fetch failed", "fetch failed"),
     }
 }
 
@@ -258,7 +258,7 @@ fn open_tray_menu(app: &AppHandle, position: PhysicalPosition<f64>) {
                 _ => {}
             });
         }
-        Err(e) => eprintln!("[16Launcher] tray menu window: {e}"),
+        Err(e) => eprintln!("[fetch failed] tray menu window: {e}"),
     }
 }
 
@@ -275,7 +275,7 @@ pub fn setup_tray(app: &App) -> tauri::Result<()> {
     let settings = load_settings_from_disk();
 
     let Some(icon) = app.default_window_icon().cloned() else {
-        eprintln!("[16Launcher] tray: default window icon missing");
+        eprintln!("[fetch failed] tray: default window icon missing");
         return Ok(());
     };
 

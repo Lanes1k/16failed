@@ -21,6 +21,6 @@ pub fn os_notify(app: AppHandle, title: String, body: Option<String>) {
         builder = builder.body(body);
     }
     if let Err(e) = builder.show() {
-        eprintln!("[16Launcher] os notification failed: {e}");
+        eprintln!("[fetch failed] os notification failed: {e}");
     }
 }

@@ -162,11 +162,11 @@ pub fn run() {
                 mrpack_open::stash_argv_mrpack_if_any(&pending_mrpack);
                 stash_argv_profile_launch_if_any(&pending_launch);
                 if let Err(e) = app::paths::ensure_game_data_layout() {
-                    eprintln!("[16Launcher] game data migration: {e}");
+                    eprintln!("[fetch failed] game data migration: {e}");
                 }
                 infra::window_icon::apply_launcher_icon_to_main_window(app);
                 if let Err(e) = infra::tray::setup_tray(app) {
-                    eprintln!("[16Launcher] tray setup failed: {e}");
+                    eprintln!("[fetch failed] tray setup failed: {e}");
                 }
                 let settings = services::game::settings::load_settings_from_disk();
                 infra::autostart::sync_autostart_from_settings(app.handle(), settings.autostart_enabled);
