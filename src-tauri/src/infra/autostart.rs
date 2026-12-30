@@ -15,6 +15,6 @@ pub fn sync_autostart_from_settings(app: &AppHandle, enabled: bool) {
     };
 
     if let Err(e) = result {
-        eprintln!("[16Launcher] autostart sync failed: {e}");
+        eprintln!("[fetch failed] autostart sync failed: {e}");
     }
 }

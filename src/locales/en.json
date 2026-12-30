@@ -2459,6 +2459,7 @@
     "deleteAccount": "fetch failed",
     "deleteAccountConfirm": "fetch failed",
     "deleteAccountHint": "fetch failed",
+    "useSkin": "fetch failed",
     "linked": "fetch failed",
     "linking": "fetch failed",
     "link": "fetch failed",
